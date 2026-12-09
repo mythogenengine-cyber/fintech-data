@@ -1,5 +1,5 @@
 FINTECH 公開數據（capex ÷ 折舊）
-匯出時間：2026-11-25T09:23:31.200315+08:00
+匯出時間：2026-12-09T12:17:27.352217+08:00
 
 == 台股（MOPS）==
 - 單位：千元（新台幣）
@@ -1815,6 +1815,8 @@ tw/companies/7848.csv
 tw/companies/7855.csv
 tw/companies/7856.csv
 tw/companies/7867.csv
+tw/companies/7869.csv
+tw/companies/7889.csv
 tw/companies/8011.csv
 tw/companies/8016.csv
 tw/companies/8021.csv

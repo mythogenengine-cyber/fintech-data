@@ -1,13 +1,13 @@
 {
- "exported_at_taipei": "2026-11-25T09:23:31.200315+08:00",
- "source_commit": "2bc1afd3e8ad879bbb45e29de2140b0c352d5d18",
- "tw_companies": 1989,
- "tw_rows": 757096,
+ "exported_at_taipei": "2026-12-09T12:17:27.352217+08:00",
+ "source_commit": "3ca36fe174977bead8ecbf8c529d4eaa09044877",
+ "tw_companies": 1991,
+ "tw_rows": 757168,
  "us_tickers": 22,
  "us_rows": 9724,
  "market_counts": {
   "twse": 1090,
-  "tpex": 898,
+  "tpex": 900,
   "": 1
  }
 }
