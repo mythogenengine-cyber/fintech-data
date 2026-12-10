@@ -5,7 +5,7 @@ year,roc_year,season,basis,report_type,capex,depreciation,capex_to_dep,prepaid_e
 2013,102,2,ttm,個別,,,,,capex:null_incomplete_ttm;dep:null_incomplete_ttm;null_missing_depreciation;null_missing_capex
 2013,102,3,quarter,個別,,197,,,capex:null_empty_operand;null_missing_capex
 2013,102,3,ttm,個別,,,,,capex:null_incomplete_ttm;dep:null_incomplete_ttm;null_missing_depreciation;null_missing_capex
-2013,102,4,quarter,個別,1,179,0.0056,,capex:sign_reversed
+2013,102,4,quarter,個別,-1,179,-0.0056,,capex:sign_reversed
 2013,102,4,ttm,個別,734,928,0.7909,,capex:r1_only
 2014,103,1,quarter,個別,,179,,,capex:null_missing_capex;null_missing_capex
 2014,103,1,ttm,個別,,831,,,capex:null_incomplete_ttm;null_missing_capex

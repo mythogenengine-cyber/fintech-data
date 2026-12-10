@@ -1,7 +1,7 @@
 year,roc_year,season,basis,report_type,capex,depreciation,capex_to_dep,prepaid_equip,note
 2013,102,1,quarter,合併,2977,31499,0.0945,19714,
 2013,102,1,ttm,合併,,,,,capex:null_incomplete_ttm;dep:null_incomplete_ttm;null_missing_depreciation;null_missing_capex
-2013,102,2,quarter,合併,6095,28518,0.2137,12231,
+2013,102,2,quarter,合併,6095,28518,0.2137,-12231,
 2013,102,2,ttm,合併,,,,,capex:null_incomplete_ttm;dep:null_incomplete_ttm;null_missing_depreciation;null_missing_capex
 2013,102,3,quarter,合併,1286,28101,0.0458,18371,
 2013,102,3,ttm,合併,,,,,capex:null_incomplete_ttm;dep:null_incomplete_ttm;null_missing_depreciation;null_missing_capex

@@ -53,8 +53,8 @@ year,roc_year,season,basis,report_type,capex,depreciation,capex_to_dep,prepaid_e
 2019,108,2,ttm,個別,1660,29784,0.0557,1860,
 2019,108,3,quarter,個別,766,6878,0.1114,0,
 2019,108,3,ttm,個別,1069,28805,0.0371,0,
-2019,108,4,quarter,個別,393,7093,0.0554,613,capex:sign_reversed
-2019,108,4,ttm,個別,373,28339,0.0132,613,"capex:ttm_mismatch(r1=373,r2=1159)"
+2019,108,4,quarter,個別,-393,7093,-0.0554,613,capex:sign_reversed
+2019,108,4,ttm,個別,373,28339,0.0132,613,
 2020,109,1,quarter,個別,,7159,,,capex:null_missing_capex;null_missing_capex
 2020,109,1,ttm,個別,,28194,,,capex:null_incomplete_ttm;null_missing_capex
 2020,109,2,quarter,個別,,7073,,,capex:null_missing_capex;null_missing_capex

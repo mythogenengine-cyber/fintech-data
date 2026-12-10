@@ -69,14 +69,14 @@ year,roc_year,season,basis,report_type,capex,depreciation,capex_to_dep,prepaid_e
 2021,110,2,ttm,合併,,4491,,,capex:null_incomplete_ttm;null_missing_capex
 2021,110,3,quarter,合併,,1118,,,capex:null_empty_operand;null_missing_capex
 2021,110,3,ttm,合併,976,4462,0.2187,,capex:r1_only
-2021,110,4,quarter,合併,1,1263,0.0008,,capex:sign_reversed
+2021,110,4,quarter,合併,-1,1263,-0.0008,,capex:sign_reversed
 2021,110,4,ttm,合併,600,4604,0.1303,,capex:r1_only
 2022,111,1,quarter,合併,1726,1482,1.1646,,
 2022,111,1,ttm,合併,,4967,,,capex:null_incomplete_ttm;null_missing_capex
 2022,111,2,quarter,合併,200,1424,0.1404,,
 2022,111,2,ttm,合併,,5287,,,capex:null_incomplete_ttm;null_missing_capex
 2022,111,3,quarter,合併,224,1474,0.1520,,
-2022,111,3,ttm,合併,2149,5643,0.3808,,"capex:ttm_mismatch(r1=2149,r2=2151)"
+2022,111,3,ttm,合併,2149,5643,0.3808,,
 2022,111,4,quarter,合併,546,1521,0.3590,,
 2022,111,4,ttm,合併,2696,5901,0.4569,,
 2023,112,1,quarter,合併,0,1530,0.0000,,

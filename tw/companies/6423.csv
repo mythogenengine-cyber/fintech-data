@@ -41,14 +41,14 @@ year,roc_year,season,basis,report_type,capex,depreciation,capex_to_dep,prepaid_e
 2023,112,2,ttm,個別,2213,12848,0.1722,,capex:r1_only;dep:r1_only
 2023,112,3,quarter,個別,22,2960,0.0074,,
 2023,112,3,ttm,個別,,,,,capex:null_incomplete_ttm;dep:null_incomplete_ttm;null_missing_depreciation;null_missing_capex
-2023,112,4,quarter,個別,9,2949,0.0031,,capex:sign_reversed
+2023,112,4,quarter,個別,-9,2949,-0.0031,,capex:sign_reversed
 2023,112,4,ttm,個別,1912,12421,0.1539,,capex:r1_only;dep:r1_only
 2024,113,1,quarter,個別,12715,1640,7.7530,,
 2024,113,1,ttm,個別,,,,,capex:null_incomplete_ttm;dep:null_incomplete_ttm;null_missing_depreciation;null_missing_capex
 2024,113,2,quarter,個別,7388,5305,1.3926,,
-2024,113,2,ttm,個別,20116,12854,1.5650,,"capex:ttm_mismatch(r1=20116,r2=20134)"
+2024,113,2,ttm,個別,20116,12854,1.5650,,
 2024,113,3,quarter,個別,9980,5553,1.7972,,
-2024,113,3,ttm,個別,30074,15447,1.9469,,"capex:ttm_mismatch(r1=30074,r2=30092)"
+2024,113,3,ttm,個別,30074,15447,1.9469,,
 2024,113,4,quarter,個別,10192,5874,1.7351,,
 2024,113,4,ttm,個別,40275,18372,2.1922,,
 2025,114,1,quarter,個別,6631,6373,1.0405,,

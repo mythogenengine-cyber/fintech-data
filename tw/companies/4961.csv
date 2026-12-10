@@ -25,14 +25,14 @@ year,roc_year,season,basis,report_type,capex,depreciation,capex_to_dep,prepaid_e
 2018,107,2,ttm,合併,87549,27729,3.1573,,capex:r1_only;dep:r1_only
 2018,107,3,quarter,合併,18419,6217,2.9627,,
 2018,107,3,ttm,合併,,,,,capex:null_incomplete_ttm;dep:null_incomplete_ttm;null_missing_depreciation;null_missing_capex
-2018,107,4,quarter,合併,1406,6281,0.2238,,capex:sign_reversed
+2018,107,4,quarter,合併,-1406,6281,-0.2238,,capex:sign_reversed
 2018,107,4,ttm,合併,20411,25858,0.7893,,capex:r1_only;dep:r1_only
 2019,108,1,quarter,合併,61249,15594,3.9277,,
 2019,108,1,ttm,合併,,,,,capex:null_incomplete_ttm;dep:null_incomplete_ttm;null_missing_depreciation;null_missing_capex
 2019,108,2,quarter,合併,59274,22863,2.5926,,
-2019,108,2,ttm,合併,137536,50955,2.6992,,"capex:ttm_mismatch(r1=137536,r2=140348)"
+2019,108,2,ttm,合併,137536,50955,2.6992,,
 2019,108,3,quarter,合併,55407,27769,1.9953,,
-2019,108,3,ttm,合併,174524,72507,2.4070,,"capex:ttm_mismatch(r1=174524,r2=177336)"
+2019,108,3,ttm,合併,174524,72507,2.4070,,
 2019,108,4,quarter,合併,41889,25964,1.6133,,
 2019,108,4,ttm,合併,217819,92190,2.3627,,
 2020,109,1,quarter,合併,54438,33410,1.6294,,

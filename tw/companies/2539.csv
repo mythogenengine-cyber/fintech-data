@@ -21,7 +21,7 @@ year,roc_year,season,basis,report_type,capex,depreciation,capex_to_dep,prepaid_e
 2015,104,2,ttm,個別,,1874,,,capex:null_incomplete_ttm;null_missing_capex
 2015,104,3,quarter,個別,47098,507,92.8955,,
 2015,104,3,ttm,個別,47215,1913,24.6811,,capex:r1_only
-2015,104,4,quarter,個別,46985,634,74.1088,,capex:sign_reversed
+2015,104,4,quarter,個別,-46985,634,-74.1088,,capex:sign_reversed
 2015,104,4,ttm,個別,230,2078,0.1107,,capex:r1_only
 2016,105,1,quarter,個別,,314,,,capex:null_missing_capex;null_missing_capex
 2016,105,1,ttm,個別,,1925,,,capex:null_incomplete_ttm;null_missing_capex

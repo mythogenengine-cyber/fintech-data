@@ -97,7 +97,7 @@ year,roc_year,season,basis,report_type,capex,depreciation,capex_to_dep,prepaid_e
 2024,113,4,ttm,合併,84,10461,0.0080,,capex:r1_only
 2025,114,1,quarter,合併,,2235,,16250,capex:null_missing_capex;null_missing_capex
 2025,114,1,ttm,合併,,9800,,,capex:null_incomplete_ttm;null_missing_capex
-2025,114,2,quarter,合併,,2239,,15872,capex:null_empty_operand;null_missing_capex
+2025,114,2,quarter,合併,,2239,,-15872,capex:null_empty_operand;null_missing_capex
 2025,114,2,ttm,合併,168,9186,0.0183,,capex:r1_only
 2025,114,3,quarter,合併,750,2217,0.3383,561,
 2025,114,3,ttm,合併,918,8920,0.1029,,capex:r1_only

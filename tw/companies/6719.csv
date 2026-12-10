@@ -11,7 +11,7 @@ year,roc_year,season,basis,report_type,capex,depreciation,capex_to_dep,prepaid_e
 2020,109,4,ttm,合併,33741,60602,0.5568,,capex:r1_only;dep:r1_only
 2021,110,2,quarter,合併,,,,,capex:null_empty_operand;dep:null_empty_operand;null_missing_depreciation;null_missing_capex
 2021,110,2,ttm,合併,37127,62125,0.5976,,capex:r1_only;dep:r1_only
-2021,110,3,quarter,合併,20976,16008,1.3103,1932,
+2021,110,3,quarter,合併,20976,16008,1.3103,-1932,
 2021,110,3,ttm,合併,,,,,capex:null_incomplete_ttm;dep:null_incomplete_ttm;null_missing_depreciation;null_missing_capex
 2021,110,4,quarter,合併,7092,15699,0.4517,,
 2021,110,4,ttm,合併,46070,62779,0.7338,,capex:r1_only;dep:r1_only

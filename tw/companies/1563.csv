@@ -8,7 +8,7 @@ year,roc_year,season,basis,report_type,capex,depreciation,capex_to_dep,prepaid_e
 2014,103,4,quarter,合併,,,,,capex:null_empty_operand;dep:null_empty_operand;null_missing_depreciation;null_missing_capex
 2014,103,4,ttm,合併,898600,447539,2.0079,117139,capex:r1_only;dep:r1_only
 2015,104,2,quarter,合併,,,,,capex:null_empty_operand;dep:null_empty_operand;null_missing_depreciation;null_missing_capex
-2015,104,2,ttm,合併,1135513,489349,2.3205,301089,capex:r1_only;dep:r1_only
+2015,104,2,ttm,合併,1135513,489349,2.3205,-213367,capex:r1_only;dep:r1_only
 2015,104,4,quarter,合併,,,,,capex:null_empty_operand;dep:null_empty_operand;null_missing_depreciation;null_missing_capex
 2015,104,4,ttm,合併,1001111,542520,1.8453,,capex:r1_only;dep:r1_only
 2016,105,2,quarter,合併,,,,,capex:null_empty_operand;dep:null_empty_operand;null_missing_depreciation;null_missing_capex

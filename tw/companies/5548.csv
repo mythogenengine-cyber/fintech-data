@@ -15,7 +15,7 @@ year,roc_year,season,basis,report_type,capex,depreciation,capex_to_dep,prepaid_e
 2024,113,1,ttm,個別,,,,,capex:null_incomplete_ttm;dep:null_incomplete_ttm;null_missing_depreciation;null_missing_capex
 2024,113,2,quarter,個別,5961,7358,0.8101,,
 2024,113,2,ttm,個別,15949,30164,0.5287,,
-2024,113,3,quarter,個別,10518,7704,1.3653,5195,
+2024,113,3,quarter,個別,10518,7704,1.3653,-5195,
 2024,113,3,ttm,個別,21451,30240,0.7094,,
 2024,113,4,quarter,個別,8751,7933,1.1031,,
 2024,113,4,ttm,個別,27882,30721,0.9076,,

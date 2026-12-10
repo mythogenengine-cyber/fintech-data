@@ -27,7 +27,7 @@ year,roc_year,season,basis,report_type,capex,depreciation,capex_to_dep,prepaid_e
 2024,113,1,ttm,合併,,,,,capex:null_incomplete_ttm;dep:null_incomplete_ttm;null_missing_depreciation;null_missing_capex
 2024,113,2,quarter,合併,2026,2094,0.9675,19,
 2024,113,2,ttm,合併,7591,8739,0.8686,3406,capex:r1_only;dep:r1_only
-2024,113,3,quarter,合併,5384,1749,3.0783,1793,
+2024,113,3,quarter,合併,5384,1749,3.0783,-1793,
 2024,113,3,ttm,合併,,,,,capex:null_incomplete_ttm;dep:null_incomplete_ttm;null_missing_depreciation;null_missing_capex
 2024,113,4,quarter,合併,89,2386,0.0373,0,
 2024,113,4,ttm,合併,7499,8467,0.8857,0,
@@ -35,8 +35,8 @@ year,roc_year,season,basis,report_type,capex,depreciation,capex_to_dep,prepaid_e
 2025,114,1,ttm,合併,7553,8609,0.8773,,
 2025,114,2,quarter,合併,5000,2903,1.7224,,
 2025,114,2,ttm,合併,10527,9418,1.1178,2675,
-2025,114,3,quarter,合併,11864,3374,3.5163,4716,
-2025,114,3,ttm,合併,17007,11043,1.5401,248,
+2025,114,3,quarter,合併,11864,3374,3.5163,-4716,
+2025,114,3,ttm,合併,17007,11043,1.5401,-248,
 2025,114,4,quarter,合併,4680,3580,1.3073,,
 2025,114,4,ttm,合併,21598,12237,1.7650,,
 2026,115,1,quarter,合併,2712,3891,0.6970,0,

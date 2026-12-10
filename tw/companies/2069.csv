@@ -3,14 +3,14 @@ year,roc_year,season,basis,report_type,capex,depreciation,capex_to_dep,prepaid_e
 2015,104,2,ttm,合併,,,,,capex:null_incomplete_ttm;dep:null_incomplete_ttm;null_missing_depreciation;null_missing_capex
 2015,104,3,quarter,合併,37166,36948,1.0059,,
 2015,104,3,ttm,合併,,,,,capex:null_incomplete_ttm;dep:null_incomplete_ttm;null_missing_depreciation;null_missing_capex
-2015,104,4,quarter,合併,7016,36643,0.1915,,capex:sign_reversed
+2015,104,4,quarter,合併,-7016,36643,-0.1915,,capex:sign_reversed
 2015,104,4,ttm,合併,52348,146823,0.3565,,capex:r1_only;dep:r1_only
 2016,105,1,quarter,合併,89750,36857,2.4351,,
 2016,105,1,ttm,合併,,,,,capex:null_incomplete_ttm;dep:null_incomplete_ttm;null_missing_depreciation;null_missing_capex
 2016,105,2,quarter,合併,34735,36039,0.9638,,
-2016,105,2,ttm,合併,154635,146487,1.0556,,"capex:ttm_mismatch(r1=154635,r2=168667)"
+2016,105,2,ttm,合併,154635,146487,1.0556,,
 2016,105,3,quarter,合併,27275,36077,0.7560,,
-2016,105,3,ttm,合併,144744,145616,0.9940,,"capex:ttm_mismatch(r1=144744,r2=158776)"
+2016,105,3,ttm,合併,144744,145616,0.9940,,
 2016,105,4,quarter,合併,178449,35725,4.9951,,
 2016,105,4,ttm,合併,330209,144698,2.2821,,
 2017,106,1,quarter,合併,402242,32781,12.2706,,

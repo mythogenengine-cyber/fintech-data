@@ -18,9 +18,9 @@ year,roc_year,season,basis,report_type,capex,depreciation,capex_to_dep,prepaid_e
 2017,106,2,quarter,個別,,,,,capex:null_empty_operand;dep:null_empty_operand;null_missing_depreciation;null_missing_capex
 2017,106,2,ttm,個別,1053,1939,0.5431,,capex:r1_only;dep:r1_only
 2017,106,4,quarter,個別,,,,,capex:null_empty_operand;dep:null_empty_operand;null_missing_depreciation;null_missing_capex
-2017,106,4,ttm,個別,409,1441,0.2838,,capex:sign_reversed;r1_only;dep:r1_only
+2017,106,4,ttm,個別,-409,1441,-0.2838,,capex:sign_reversed;r1_only;dep:r1_only
 2018,107,2,quarter,個別,,,,,capex:null_empty_operand;dep:null_empty_operand;null_missing_depreciation;null_missing_capex
-2018,107,2,ttm,個別,1,1390,0.0007,,capex:sign_reversed;r1_only;dep:r1_only
+2018,107,2,ttm,個別,-817,1390,-0.5878,,capex:sign_reversed;r1_only;dep:r1_only
 2018,107,4,quarter,個別,,,,,capex:null_empty_operand;dep:null_empty_operand;null_missing_depreciation;null_missing_capex
 2018,107,4,ttm,個別,1203,1184,1.0160,,capex:r1_only;dep:r1_only
 2019,108,2,quarter,個別,,,,,capex:null_empty_operand;dep:null_empty_operand;null_missing_depreciation;null_missing_capex

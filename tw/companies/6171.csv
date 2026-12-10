@@ -77,7 +77,7 @@ year,roc_year,season,basis,report_type,capex,depreciation,capex_to_dep,prepaid_e
 2022,111,2,ttm,個別,222,3332,0.0666,,capex:r1_only
 2022,111,3,quarter,個別,0,843,0.0000,,
 2022,111,3,ttm,個別,222,3344,0.0664,,capex:r1_only
-2022,111,4,quarter,個別,1,595,0.0017,,capex:sign_reversed
+2022,111,4,quarter,個別,-1,595,-0.0017,,capex:sign_reversed
 2022,111,4,ttm,個別,221,3108,0.0711,,capex:r1_only
 2023,112,1,quarter,個別,,19,,,capex:null_missing_capex;null_missing_capex
 2023,112,1,ttm,個別,,2296,,,capex:null_incomplete_ttm;null_missing_capex

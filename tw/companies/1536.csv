@@ -3,14 +3,14 @@ year,roc_year,season,basis,report_type,capex,depreciation,capex_to_dep,prepaid_e
 2013,102,1,ttm,合併,,,,,capex:null_incomplete_ttm;dep:null_incomplete_ttm;null_missing_depreciation;null_missing_capex
 2013,102,2,quarter,合併,216768,61884,3.5028,,
 2013,102,2,ttm,合併,,,,,capex:null_incomplete_ttm;dep:null_incomplete_ttm;null_missing_depreciation;null_missing_capex
-2013,102,3,quarter,合併,23973,49476,0.4845,,capex:sign_reversed
+2013,102,3,quarter,合併,-23973,49476,-0.4845,,capex:sign_reversed
 2013,102,3,ttm,合併,,,,,capex:null_incomplete_ttm;dep:null_incomplete_ttm;null_missing_depreciation;null_missing_capex
 2013,102,4,quarter,合併,51352,59165,0.8679,,
-2013,102,4,ttm,合併,273611,222688,1.2287,,"capex:ttm_mismatch(r1=273611,r2=321557)"
+2013,102,4,ttm,合併,273611,222688,1.2287,,
 2014,103,1,quarter,合併,109852,68595,1.6015,31799,
-2014,103,1,ttm,合併,353999,239120,1.4804,,"capex:ttm_mismatch(r1=353999,r2=401945)"
+2014,103,1,ttm,合併,353999,239120,1.4804,,
 2014,103,2,quarter,合併,40751,68396,0.5958,89264,
-2014,103,2,ttm,合併,177982,245632,0.7246,,"capex:ttm_mismatch(r1=177982,r2=225928)"
+2014,103,2,ttm,合併,177982,245632,0.7246,,
 2014,103,3,quarter,合併,23595,66652,0.3540,103737,
 2014,103,3,ttm,合併,225550,262808,0.8582,,
 2014,103,4,quarter,合併,59601,67119,0.8880,,
@@ -83,7 +83,7 @@ year,roc_year,season,basis,report_type,capex,depreciation,capex_to_dep,prepaid_e
 2023,112,1,ttm,合併,1274575,660146,1.9307,,
 2023,112,2,quarter,合併,122178,177683,0.6876,,
 2023,112,2,ttm,合併,1078818,680048,1.5864,,
-2023,112,3,quarter,合併,309179,190383,1.6240,123461,
+2023,112,3,quarter,合併,309179,190383,1.6240,-123461,
 2023,112,3,ttm,合併,1008269,706226,1.4277,,
 2023,112,4,quarter,合併,158289,171778,0.9215,116312,
 2023,112,4,ttm,合併,874435,711179,1.2296,129337,
@@ -101,7 +101,7 @@ year,roc_year,season,basis,report_type,capex,depreciation,capex_to_dep,prepaid_e
 2025,114,2,ttm,合併,391116,713915,0.5478,144058,
 2025,114,3,quarter,合併,57740,182645,0.3161,5695,
 2025,114,3,ttm,合併,395227,720093,0.5489,92905,
-2025,114,4,quarter,合併,355290,185296,1.9174,59267,
+2025,114,4,quarter,合併,355290,185296,1.9174,-59267,
 2025,114,4,ttm,合併,625831,726525,0.8614,17555,
 2026,115,1,quarter,合併,67819,188185,0.3604,,
 2026,115,1,ttm,合併,638160,734663,0.8686,,

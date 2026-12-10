@@ -3,7 +3,7 @@ year,roc_year,season,basis,report_type,capex,depreciation,capex_to_dep,prepaid_e
 2013,102,1,ttm,合併,,,,,capex:null_incomplete_ttm;dep:null_incomplete_ttm;null_missing_depreciation;null_missing_capex
 2013,102,2,quarter,合併,162253,209858,0.7732,34297,
 2013,102,2,ttm,合併,,,,,capex:null_incomplete_ttm;dep:null_incomplete_ttm;null_missing_depreciation;null_missing_capex
-2013,102,3,quarter,合併,62890,214477,0.2932,5852,
+2013,102,3,quarter,合併,62890,214477,0.2932,-5852,
 2013,102,3,ttm,合併,,,,,capex:null_incomplete_ttm;dep:null_incomplete_ttm;null_missing_depreciation;null_missing_capex
 2013,102,4,quarter,合併,32950,249617,0.1320,49353,
 2013,102,4,ttm,合併,592606,848333,0.6986,96643,
@@ -21,7 +21,7 @@ year,roc_year,season,basis,report_type,capex,depreciation,capex_to_dep,prepaid_e
 2015,104,2,ttm,合併,239307,867509,0.2759,104886,
 2015,104,3,quarter,合併,72193,207464,0.3480,18662,
 2015,104,3,ttm,合併,247364,861313,0.2872,99349,
-2015,104,4,quarter,合併,164626,195748,0.8410,6711,
+2015,104,4,quarter,合併,164626,195748,0.8410,-6711,
 2015,104,4,ttm,合併,346694,819902,0.4228,68658,
 2016,105,1,quarter,合併,250023,200941,1.2443,7145,
 2016,105,1,ttm,合併,572804,813727,0.7039,33111,
@@ -33,7 +33,7 @@ year,roc_year,season,basis,report_type,capex,depreciation,capex_to_dep,prepaid_e
 2016,105,4,ttm,合併,808015,841477,0.9602,28596,
 2017,106,1,quarter,合併,69223,213400,0.3244,7391,
 2017,106,1,ttm,合併,627215,853936,0.7345,28842,
-2017,106,2,quarter,合併,217967,215757,1.0102,1,
+2017,106,2,quarter,合併,217967,215757,1.0102,-1,
 2017,106,2,ttm,合併,554821,868777,0.6386,7411,
 2017,106,3,quarter,合併,83222,225050,0.3698,0,
 2017,106,3,ttm,合併,481588,876756,0.5493,7390,
@@ -45,7 +45,7 @@ year,roc_year,season,basis,report_type,capex,depreciation,capex_to_dep,prepaid_e
 2018,107,2,ttm,合併,463804,864314,0.5366,11366,
 2018,107,3,quarter,合併,119005,217569,0.5470,17437,
 2018,107,3,ttm,合併,499587,856833,0.5831,28803,
-2018,107,4,quarter,合併,107995,225112,0.4797,28802,
+2018,107,4,quarter,合併,107995,225112,0.4797,-28802,
 2018,107,4,ttm,合併,535792,856561,0.6255,0,
 2019,108,1,quarter,合併,96462,229537,0.4202,,
 2019,108,1,ttm,合併,572564,871569,0.6569,,
